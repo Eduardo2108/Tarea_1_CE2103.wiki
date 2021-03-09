@@ -17,5 +17,7 @@ Además se revisa que la instancia de la lista de Collector esté correcta para 
 En este algoritmo se recorre la lista utilizando un ciclo **for**, para mostrar en la consola la lista de direcciones de memoria.
 ***
 ![collector_show](https://user-images.githubusercontent.com/42503164/110425756-80c1b800-806a-11eb-97d9-2782048e128e.png)
-
+# Almacenamiento de las direcciones de memoria.
+Para almacenar las direcciones de memoria se utilizó una lista simplemente enlazada, la cual utiliza el siguiente método para agregar elementos.
+***
 ![sll_append](https://user-images.githubusercontent.com/42503164/110426201-486ea980-806b-11eb-9a3c-2e1898279b66.png)
